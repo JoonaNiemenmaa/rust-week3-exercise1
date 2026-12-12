@@ -27,12 +27,12 @@ impl Country {
         &self.nimi
     }
 
-    pub fn get_population(&self) -> i32 {
-        self.väestö
+    pub fn get_population(&self) -> &i32 {
+        6self.väestö
     }
 
-    pub fn get_army_size(&self) -> i32 {
-        self.armeijan_koko
+    pub fn get_army_size(&self) -> &i32 {
+        &self.armeijan_koko
     }
 
     pub fn print(&self) {
