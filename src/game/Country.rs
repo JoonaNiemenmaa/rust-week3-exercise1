@@ -28,7 +28,7 @@ impl Country {
     }
 
     pub fn get_population(&self) -> &i32 {
-        6self.väestö
+        &self.väestö
     }
 
     pub fn get_army_size(&self) -> &i32 {
