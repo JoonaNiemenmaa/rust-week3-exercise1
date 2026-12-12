@@ -11,7 +11,7 @@ fn main() {
     let denmark = Country::new(String::from("Denmark"), 6_000_000, 50_000, vec![], false);
 
     println!("| 1) Finland | 2) Sweden | 3) Norway | 4) Denmark |");
-    println!("Choose your country:");
+    println!("Choose your country: ");
 
     let mut syöte = String::new();
 
