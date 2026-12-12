@@ -32,5 +32,7 @@ fn main() {
             4 => denmark.print(),
             _ => println!("Tuntematon valinta."),
         }
+
+        break;
     }
 }
