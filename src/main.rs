@@ -1,6 +1,6 @@
 mod game;
 
-use game::country::Country;
+use game::Country::Country;
 
 use std::io;
 
